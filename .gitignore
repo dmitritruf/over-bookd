@@ -31,10 +31,8 @@ npm-debug.log
 
 .DS_Store
 
-.env
 
 # IDE
-.vscode
 .dist
 .idea
 
@@ -45,3 +43,4 @@ npm-debug.log
 dist
 
 .triage-policies.yml
+config.bat

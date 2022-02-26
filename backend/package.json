@@ -2,14 +2,14 @@
   "name": "overbookd",
   "version": "0.21.1-beta",
   "scripts": {
-    "build": "./node_modules/.bin/ts-node build.ts",
+    "build": "node init && ./node_modules/.bin/ts-node build.ts",
     "lint:check": "eslint .",
     "lint": "eslint . --fix",
     "pretify:check": "prettier . --check",
     "pretify": "prettier . --write",
     "prepare": "cd .. && husky install",
-    "start": "node -r module-alias/register ./dist --env=production",
-    "start:dev": "nodemon",
+    "start": "node init && node -r module-alias/register ./dist --env=production",
+    "start:dev": "node init && nodemon",
     "test": "jest --runInBand --verbose",
     "test:coverage": "jest --runInBand --coverage"
   },
