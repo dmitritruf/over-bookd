@@ -6,10 +6,10 @@
     "**/*.(js|ts|vue)": "eslint --fix"
   },
   "scripts": {
-    "dev": "nuxt",
-    "dev:host": "nuxt --hostname '0'",
-    "build": "./node_modules/.bin/nuxt build",
-    "start": "nuxt-ts start",
+    "dev": "node init && nuxt",
+    "dev:host": "node init && nuxt --hostname '0'",
+    "build": "node init && ./node_modules/.bin/nuxt build",
+    "start": "node init && nuxt-ts start",
     "generate": "nuxt-ts generate",
     "lint:js": "eslint --ext \".js,.ts,.vue\" --ignore-path .gitignore . --fix",
     "lint": "npm run lint:js",
